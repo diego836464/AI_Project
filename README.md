@@ -9,7 +9,7 @@ Crear un repositorio, generar con GitHub Copilot un sistema de recomendaci처n b�
 ## Proceso seguido
 1. **Cuenta GitHub y plan gratuito:** ingreso a https://github.com/, secci처n *Pricing* y selecci처n del plan *Free*; validaci처n del correo.
 2. **Activaci처n de Copilot:** acceso a GitHub Copilot con la cuenta.
-3. **Repositorio:** bot처n *New*, nombre `AI_Project`, README y .gitignore (Python) agregados, clic en *Create repository*. _(captura: capturas/03_repositorio.png)_
+3. **Repositorio:** bot처n *New*, nombre `AI_Project`, README y .gitignore (Python) agregados, clic en *Create repository*.
 4. **Clonado local en VS Code:**
    ```bash
    git clone https://github.com/diego836464/AI_Project.git
