@@ -7,25 +7,24 @@ Autor: Diego Mendoza – Ingeniería Eléctrica
 Crear un repositorio, generar con GitHub Copilot un sistema de recomendación básico en Python y versionarlo con Git.
 
 ## Proceso seguido
-1. **Cuenta GitHub y plan gratuito:** ingreso a https://github.com/, sección *Pricing* y selección del plan *Free*; validación del correo. _(captura: capturas/01_cuenta.png)_
-2. **Activación de Copilot:** acceso a GitHub Copilot con la cuenta (plan gratuito/estudiante). _(captura: capturas/02_copilot.png)_
+1. **Cuenta GitHub y plan gratuito:** ingreso a https://github.com/, sección *Pricing* y selección del plan *Free*; validación del correo.
+2. **Activación de Copilot:** acceso a GitHub Copilot con la cuenta.
 3. **Repositorio:** botón *New*, nombre `AI_Project`, README y .gitignore (Python) agregados, clic en *Create repository*. _(captura: capturas/03_repositorio.png)_
 4. **Clonado local en VS Code:**
    ```bash
    git clone https://github.com/diego836464/AI_Project.git
    cd AI_Project
    ```
-   _(captura: capturas/04_clone.png)_
-5. **Archivo `recommendation_system.py`:** creado desde el explorador de VS Code. _(captura: capturas/05_archivo.png)_
-6. **Código inicial con Copilot:** se escribió un comentario descriptivo y Copilot sugirió el flujo completo (carga de datos, división train/test, KNN, evaluación y función `recommend`). _(captura: capturas/06_copilot_codigo.png)_
-7. **Ejecución:** `python recommendation_system.py` → `Accuracy: 100.00%` y `Recommended Product: 0`. _(captura: capturas/07_ejecucion.png)_
+5. **Archivo `recommendation_system.py`:** creado desde el explorador de VS Code.
+6. **Código inicial con Copilot:** se escribió un comentario descriptivo y Copilot sugirió el flujo completo (carga de datos, división train/test, KNN, evaluación y función `recommend`).
+7. **Ejecución:** `python recommendation_system.py` → `Accuracy: 100.00%` y `Recommended Product: 0`.
 8. **Commit y push:**
    ```bash
    git add .
    git commit -m "Add recommendation system example"
    git push -u origin main
    ```
-   _(captura: capturas/08_push.png)_
+  
 
 ## Cómo funciona el código
 - Se usan tres características numéricas por producto y una etiqueta de categoría.
